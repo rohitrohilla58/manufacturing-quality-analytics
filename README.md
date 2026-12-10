@@ -26,3 +26,8 @@ Generate CSV → load with Pandas → validate schema and mass balance → calcu
 ## Architecture
 
 Generate CSV → load with Pandas → validate schema and mass balance → calculate KPIs → analyse with SQL and Streamlit.
+
+
+## Synthetic data
+
+Records include date, line, shift, grade, temperature, pressure, speed, operator experience, input, accepted output, scrap and defect labels. A fixed seed makes generation reproducible.
