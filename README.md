@@ -46,3 +46,8 @@ Checks cover required columns, empty data, nulls, numeric types, positive input,
 ## KPI methodology
 
 Yield and scrap use aggregated mass totals. Weighted yield avoids giving a small batch and a large batch equal influence.
+
+
+## Line scorecard
+
+Groups by line and reports batch count, input, accepted output, scrap, average defects, weighted yield and scrap percentage.
