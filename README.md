@@ -16,3 +16,8 @@ streamlit run dashboard.py
 **KPIs:** Yield = accepted output / input × 100. Scrap = scrap / input × 100.
 
 **Data disclaimer:** records are synthetic and generated for demonstration. They are not plant, NIT Srinagar, IIT Ropar, BHEL, PGCIL or employer data. Simulated associations do not establish causation.
+
+
+## Architecture
+
+Generate CSV → load with Pandas → validate schema and mass balance → calculate KPIs → analyse with SQL and Streamlit.
