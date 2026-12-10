@@ -56,3 +56,8 @@ Groups by line and reports batch count, input, accepted output, scrap, average d
 ## SQL design
 
 Queries use GROUP BY, SUM, AVG and NULLIF to answer production and quality questions.
+
+
+## Dashboard filters
+
+Streamlit filters allow selection of line, material grade and shift. KPI cards and charts update for selected records.
