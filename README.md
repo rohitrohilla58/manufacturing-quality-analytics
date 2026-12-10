@@ -66,3 +66,8 @@ Streamlit filters allow selection of line, material grade and shift. KPI cards a
 ## Visualisations
 
 The dashboard compares yield by line and plots accepted output and scrap over time.
+
+
+## Testing
+
+Automated tests cover yield, scrap, aggregate KPIs and line grouping. Extend with malformed-data and validation tests.
