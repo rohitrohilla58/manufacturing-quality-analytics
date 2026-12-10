@@ -51,3 +51,8 @@ Yield and scrap use aggregated mass totals. Weighted yield avoids giving a small
 ## Line scorecard
 
 Groups by line and reports batch count, input, accepted output, scrap, average defects, weighted yield and scrap percentage.
+
+
+## SQL design
+
+Queries use GROUP BY, SUM, AVG and NULLIF to answer production and quality questions.
