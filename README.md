@@ -61,3 +61,8 @@ Queries use GROUP BY, SUM, AVG and NULLIF to answer production and quality quest
 ## Dashboard filters
 
 Streamlit filters allow selection of line, material grade and shift. KPI cards and charts update for selected records.
+
+
+## Visualisations
+
+The dashboard compares yield by line and plots accepted output and scrap over time.
