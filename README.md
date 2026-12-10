@@ -1,0 +1,18 @@
+# Manufacturing Quality Analytics
+
+**Project owner: Rohit Rohilla** · [@rohitrohilla58](https://github.com/rohitrohilla58)
+
+Portfolio project exploring synthetic manufacturing production and quality data with Python, Pandas, NumPy, SQL, Matplotlib and Streamlit.
+
+## Run
+```bash
+python -m venv .venv
+pip install -r requirements.txt
+python scripts/generate_data.py
+python -m src.analysis
+streamlit run dashboard.py
+```
+
+**KPIs:** Yield = accepted output / input × 100. Scrap = scrap / input × 100.
+
+**Data disclaimer:** records are synthetic and generated for demonstration. They are not plant, NIT Srinagar, IIT Ropar, BHEL, PGCIL or employer data. Simulated associations do not establish causation.
