@@ -21,3 +21,8 @@ streamlit run dashboard.py
 ## Architecture
 
 Generate CSV → load with Pandas → validate schema and mass balance → calculate KPIs → analyse with SQL and Streamlit.
+
+
+## Architecture
+
+Generate CSV → load with Pandas → validate schema and mass balance → calculate KPIs → analyse with SQL and Streamlit.
