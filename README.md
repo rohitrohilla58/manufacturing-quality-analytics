@@ -41,3 +41,8 @@ date is batch date; line, shift and grade are categories; temperature_c is °C; 
 ## Validation
 
 Checks cover required columns, empty data, nulls, numeric types, positive input, non-negative output and accepted-output-plus-scrap reconciliation.
+
+
+## KPI methodology
+
+Yield and scrap use aggregated mass totals. Weighted yield avoids giving a small batch and a large batch equal influence.
