@@ -36,3 +36,8 @@ Records include date, line, shift, grade, temperature, pressure, speed, operator
 ## Data dictionary
 
 date is batch date; line, shift and grade are categories; temperature_c is °C; pressure_bar is bar; line_speed_m_min is m/min; mass fields are tonnes.
+
+
+## Validation
+
+Checks cover required columns, empty data, nulls, numeric types, positive input, non-negative output and accepted-output-plus-scrap reconciliation.
