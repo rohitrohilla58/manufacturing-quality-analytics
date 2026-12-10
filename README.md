@@ -31,3 +31,8 @@ Generate CSV → load with Pandas → validate schema and mass balance → calcu
 ## Synthetic data
 
 Records include date, line, shift, grade, temperature, pressure, speed, operator experience, input, accepted output, scrap and defect labels. A fixed seed makes generation reproducible.
+
+
+## Data dictionary
+
+date is batch date; line, shift and grade are categories; temperature_c is °C; pressure_bar is bar; line_speed_m_min is m/min; mass fields are tonnes.
